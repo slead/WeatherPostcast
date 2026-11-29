@@ -3,7 +3,7 @@
   "forecasts": {
     "2026-11-29": {
       "0": {
-        "forecast": "Mostly sunny. Winds north to northeasterly 15 to 20 km/h shifting westerly 20 to 30 km/h in the early afternoon then becoming southwesterly and light in the late evening.",
+        "forecast": "Mostly sunny. Winds northwesterly 15 to 20 km/h tending westerly 20 to 30 km/h in the early afternoon then becoming light in the late evening.",
         "icon_code": 3,
         "precipitation_prob": "5%",
         "precis": "Mostly sunny.",
@@ -69,10 +69,10 @@
     },
     "2026-11-30": {
       "1": {
-        "forecast": "Partly cloudy. Light winds becoming southwesterly 20 to 30 km/h in the middle of the day then becoming light in the late evening.",
+        "forecast": "Cloud clearing. Light winds becoming southwesterly 20 to 30 km/h in the middle of the day then becoming light in the late evening.",
         "icon_code": 3,
         "precipitation_prob": "10%",
-        "precis": "Partly cloudy.",
+        "precis": "Cloud clearing.",
         "temp_max": 34,
         "temp_min": 22
       },
@@ -127,7 +127,7 @@
     },
     "2026-12-01": {
       "2": {
-        "forecast": "Mostly sunny. Light winds becoming southwesterly 15 to 25 km/h during the morning then tending southerly 20 to 25 km/h during the evening.",
+        "forecast": "Mostly sunny. Light winds becoming southwesterly 15 to 25 km/h in the morning then tending southerly 20 to 25 km/h in the late evening.",
         "icon_code": 3,
         "precipitation_prob": "5%",
         "precis": "Mostly sunny.",
@@ -293,6 +293,16 @@
         "precis": "Sunny.",
         "temp_max": 28,
         "temp_min": 21
+      }
+    },
+    "2026-12-06": {
+      "7": {
+        "forecast": "Cloud clearing. Light winds becoming southwesterly 15 to 25 km/h during the day.",
+        "icon_code": 3,
+        "precipitation_prob": "5%",
+        "precis": "Cloud clearing.",
+        "temp_max": 27,
+        "temp_min": 20
       }
     }
   },

@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-11-29": {
       "0": {
-        "forecast": "Cloudy. Very high chance of showers, with possible small hail in the late afternoon and evening. Winds west to northwesterly 30 to 45 km/h turning southwesterly 30 to 40 km/h in the evening.",
+        "forecast": "Cloudy. Very high chance of showers, with possible small hail. Winds westerly 30 to 40 km/h tending southwesterly in the evening.",
         "icon_code": 11,
-        "precipitation_prob": "95%",
-        "precis": "Showers increasing.",
+        "precipitation_prob": "90%",
+        "precis": "Showers.",
         "temp_max": 16,
         "temp_min": null
       },
@@ -69,7 +69,7 @@
     },
     "2026-11-30": {
       "1": {
-        "forecast": "Cloudy. Very high chance of showers, most likely in the morning and early afternoon with possible small hail. Winds southwesterly 30 to 40 km/h tending westerly 25 to 40 km/h in the early afternoon.",
+        "forecast": "Cloudy. Very high chance of showers, most likely in the morning and early afternoon with possible small hail. Winds southwesterly 30 to 40 km/h tending westerly in the early afternoon then decreasing to 25 to 30 km/h in the evening.",
         "icon_code": 11,
         "precipitation_prob": "90%",
         "precis": "Showers.",
@@ -127,7 +127,7 @@
     },
     "2026-12-01": {
       "2": {
-        "forecast": "Cloudy. Medium chance of showers in the morning and afternoon. Winds westerly 25 to 30 km/h tending northwesterly 25 to 40 km/h during the morning then tending northerly 25 to 30 km/h during the evening.",
+        "forecast": "Cloudy. Medium chance of showers in the morning and early afternoon. Winds westerly 25 to 30 km/h tending northwesterly 25 to 40 km/h in the early morning then tending northerly 25 to 30 km/h in the late evening.",
         "icon_code": 11,
         "precipitation_prob": "50%",
         "precis": "Shower or two clearing.",
@@ -177,7 +177,7 @@
     },
     "2026-12-02": {
       "3": {
-        "forecast": "Cloudy. Very high chance of showers, most likely in the morning and afternoon. Winds north to northwesterly 25 to 30 km/h increasing to 35 km/h before turning west to southwesterly 20 to 30 km/h during the afternoon.",
+        "forecast": "Cloudy. Very high chance of showers, most likely in the morning and afternoon. Winds north to northwesterly 25 to 35 km/h turning west to southwesterly 20 to 30 km/h during the afternoon.",
         "icon_code": 11,
         "precipitation_prob": "90%",
         "precis": "Showers.",
@@ -219,7 +219,7 @@
     },
     "2026-12-03": {
       "4": {
-        "forecast": "Cloudy. High chance of showers, most likely later in the day. Winds northwesterly 25 to 40 km/h.",
+        "forecast": "Cloudy. High chance of showers, most likely in the afternoon and evening. Winds northwesterly 25 to 40 km/h.",
         "icon_code": 11,
         "precipitation_prob": "70%",
         "precis": "Shower or two.",
@@ -279,9 +279,9 @@
     },
     "2026-12-05": {
       "6": {
-        "forecast": "Cloudy. Very high chance of showers. Winds westerly 30 to 40 km/h.",
+        "forecast": "Cloudy. High chance of showers. Winds westerly 30 to 40 km/h.",
         "icon_code": 11,
-        "precipitation_prob": "90%",
+        "precipitation_prob": "80%",
         "precis": "Showers.",
         "temp_max": 16,
         "temp_min": 10
@@ -291,6 +291,16 @@
         "icon_code": 11,
         "precipitation_prob": "90%",
         "precis": "Showers.",
+        "temp_max": 16,
+        "temp_min": 9
+      }
+    },
+    "2026-12-06": {
+      "7": {
+        "forecast": "Cloudy. High chance of showers, most likely during the morning. Winds westerly 25 to 35 km/h tending southwesterly 20 to 25 km/h later.",
+        "icon_code": 11,
+        "precipitation_prob": "80%",
+        "precis": "Showers easing.",
         "temp_max": 16,
         "temp_min": 9
       }
