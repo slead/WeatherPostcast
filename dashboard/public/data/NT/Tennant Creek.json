@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-11-30": {
       "0": {
-        "forecast": "Sunny. Winds southeasterly 25 to 35 km/h.",
-        "icon_code": 1,
+        "forecast": "Clear. Winds southeasterly 15 to 25 km/h.",
+        "icon_code": 2,
         "precipitation_prob": "0%",
-        "precis": "Sunny.",
+        "precis": "Clear.",
         "temp_max": 36,
         "temp_min": null
       },
@@ -127,7 +127,7 @@
     },
     "2026-12-02": {
       "2": {
-        "forecast": "Sunny. Winds easterly 15 to 25 km/h becoming light during the day.",
+        "forecast": "Sunny. Winds easterly 15 to 25 km/h becoming light in the middle of the day.",
         "icon_code": 1,
         "precipitation_prob": "0%",
         "precis": "Sunny.",
@@ -219,10 +219,10 @@
     },
     "2026-12-04": {
       "4": {
-        "forecast": "Mostly sunny. Slight chance of a shower. The chance of a thunderstorm later in the day. Winds northerly 15 to 20 km/h.",
-        "icon_code": 3,
-        "precipitation_prob": "20%",
-        "precis": "Mostly sunny.",
+        "forecast": "Sunny. Winds northerly 15 to 20 km/h becoming light during the morning.",
+        "icon_code": 1,
+        "precipitation_prob": "10%",
+        "precis": "Sunny.",
         "temp_max": 40,
         "temp_min": 25
       },
@@ -253,7 +253,7 @@
     },
     "2026-12-05": {
       "5": {
-        "forecast": "Mostly sunny. Slight chance of a shower. The chance of a thunderstorm later in the day. Winds north to northeasterly 15 to 20 km/h turning easterly during the day.",
+        "forecast": "Mostly sunny. Slight chance of a shower. Winds northerly 15 to 20 km/h turning east to northeasterly during the day.",
         "icon_code": 3,
         "precipitation_prob": "20%",
         "precis": "Mostly sunny.",
@@ -293,6 +293,16 @@
         "precis": "Mostly sunny.",
         "temp_max": 41,
         "temp_min": 26
+      }
+    },
+    "2026-12-07": {
+      "7": {
+        "forecast": "Mostly sunny. Slight chance of a shower. Winds northeasterly 15 to 20 km/h tending easterly during the day.",
+        "icon_code": 3,
+        "precipitation_prob": "20%",
+        "precis": "Mostly sunny.",
+        "temp_max": 41,
+        "temp_min": 28
       }
     }
   },
