@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-01": {
       "0": {
-        "forecast": "Mostly sunny. Winds north to northwesterly 15 to 25 km/h tending northwest to southwesterly in the late afternoon then becoming light in the evening.",
+        "forecast": "Mostly clear. Winds west to northwesterly 20 to 25 km/h turning south to southwesterly 15 to 20 km/h in the evening then becoming light in the late evening.",
         "icon_code": 3,
         "precipitation_prob": "0%",
-        "precis": "Mostly sunny.",
+        "precis": "Mostly clear.",
         "temp_max": 26,
         "temp_min": null
       },
@@ -69,10 +69,10 @@
     },
     "2026-12-02": {
       "1": {
-        "forecast": "Partly cloudy. Winds northerly 15 to 25 km/h tending northwesterly in the early morning then turning west to southwesterly in the middle of the day.",
+        "forecast": "Mostly sunny. Winds northerly 15 to 20 km/h shifting west to southwesterly 20 to 30 km/h in the middle of the day then becoming southwesterly and light in the late evening.",
         "icon_code": 3,
         "precipitation_prob": "10%",
-        "precis": "Partly cloudy.",
+        "precis": "Mostly sunny.",
         "temp_max": 25,
         "temp_min": 12
       },
@@ -127,7 +127,7 @@
     },
     "2026-12-03": {
       "2": {
-        "forecast": "Partly cloudy. Light winds becoming northwesterly 15 to 25 km/h during the morning then tending westerly 25 to 35 km/h during the day.",
+        "forecast": "Partly cloudy. Light winds becoming northwesterly 15 to 25 km/h in the morning then tending westerly 25 to 40 km/h in the middle of the day.",
         "icon_code": 3,
         "precipitation_prob": "10%",
         "precis": "Partly cloudy.",
@@ -177,10 +177,10 @@
     },
     "2026-12-04": {
       "3": {
-        "forecast": "Cloudy. Medium chance of showers, most likely in the morning. Winds northwesterly 20 to 25 km/h tending westerly 25 to 35 km/h during the morning.",
+        "forecast": "Cloudy. Medium chance of showers, most likely in the morning. Winds northwesterly 20 to 25 km/h tending westerly 25 to 40 km/h during the morning.",
         "icon_code": 11,
         "precipitation_prob": "60%",
-        "precis": "Shower or two.",
+        "precis": "Shower or two. Becoming windy.",
         "temp_max": 20,
         "temp_min": 14
       },
@@ -219,7 +219,7 @@
     },
     "2026-12-05": {
       "4": {
-        "forecast": "Partly cloudy. Winds west to northwesterly 15 to 20 km/h turning southwesterly 15 to 25 km/h during the day.",
+        "forecast": "Partly cloudy. Winds west to northwesterly 15 to 20 km/h tending west to southwesterly 15 to 25 km/h during the day.",
         "icon_code": 3,
         "precipitation_prob": "10%",
         "precis": "Partly cloudy.",
@@ -253,7 +253,7 @@
     },
     "2026-12-06": {
       "5": {
-        "forecast": "Cloudy. High chance of showers. Winds west to northwesterly 15 to 20 km/h turning south to southwesterly 20 to 30 km/h during the day.",
+        "forecast": "Cloudy. High chance of showers. Winds west to northwesterly 15 to 20 km/h turning south to southwesterly 25 to 35 km/h during the day.",
         "icon_code": 11,
         "precipitation_prob": "70%",
         "precis": "Shower or two.",
@@ -279,7 +279,7 @@
     },
     "2026-12-07": {
       "6": {
-        "forecast": "Cloudy. Winds southerly 20 to 25 km/h tending southeasterly 15 to 25 km/h during the morning.",
+        "forecast": "Cloudy. Winds southerly 20 to 25 km/h tending southeasterly 20 to 30 km/h during the morning.",
         "icon_code": 4,
         "precipitation_prob": "10%",
         "precis": "Cloudy.",
@@ -293,6 +293,16 @@
         "precis": "Partly cloudy.",
         "temp_max": 19,
         "temp_min": 11
+      }
+    },
+    "2026-12-08": {
+      "7": {
+        "forecast": "Partly cloudy. Slight chance of a shower, most likely later in the day. Winds east to southeasterly 15 to 20 km/h turning south to southwesterly 15 to 25 km/h during the day.",
+        "icon_code": 3,
+        "precipitation_prob": "30%",
+        "precis": "Partly cloudy.",
+        "temp_max": 22,
+        "temp_min": 8
       }
     }
   },
