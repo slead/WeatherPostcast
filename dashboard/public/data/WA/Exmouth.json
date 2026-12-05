@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-05": {
       "0": {
-        "forecast": "Mostly sunny. Winds southeast to southwesterly 15 to 20 km/h tending northwest to southwesterly 20 to 25 km/h in the middle of the day then becoming southwesterly 20 to 30 km/h in the evening.",
-        "icon_code": 3,
+        "forecast": "Sunny. Winds northwesterly 20 to 25 km/h tending westerly in the early afternoon then tending southwesterly 20 to 30 km/h in the evening.",
+        "icon_code": 1,
         "precipitation_prob": "0%",
-        "precis": "Mostly sunny.",
+        "precis": "Sunny.",
         "temp_max": 32,
         "temp_min": null
       },
@@ -69,7 +69,7 @@
     },
     "2026-12-06": {
       "1": {
-        "forecast": "Sunny. Winds south to southwesterly 15 to 20 km/h tending northwesterly 15 to 25 km/h in the middle of the day then tending west to southwesterly in the late afternoon.",
+        "forecast": "Sunny. Winds south to southwesterly 15 to 20 km/h tending northwest to southwesterly 15 to 25 km/h in the middle of the day then becoming southwesterly 15 to 20 km/h in the evening.",
         "icon_code": 1,
         "precipitation_prob": "5%",
         "precis": "Sunny.",
@@ -127,9 +127,9 @@
     },
     "2026-12-07": {
       "2": {
-        "forecast": "Mostly sunny. Winds southeast to southwesterly 15 to 20 km/h tending northwesterly 15 to 25 km/h during the day then tending northwest to southwesterly during the afternoon.",
+        "forecast": "Mostly sunny. Winds southeast to southwesterly 15 to 20 km/h tending northwesterly 15 to 25 km/h in the middle of the day then tending northwest to southwesterly in the late afternoon.",
         "icon_code": 3,
-        "precipitation_prob": "5%",
+        "precipitation_prob": "10%",
         "precis": "Mostly sunny.",
         "temp_max": 34,
         "temp_min": 21
@@ -284,7 +284,17 @@
         "precipitation_prob": "0%",
         "precis": "Sunny.",
         "temp_max": 34,
-        "temp_min": 21
+        "temp_min": 20
+      }
+    },
+    "2026-12-12": {
+      "7": {
+        "forecast": "Sunny. Winds southerly 25 to 35 km/h tending southwesterly 30 to 35 km/h during the day.",
+        "icon_code": 1,
+        "precipitation_prob": "0%",
+        "precis": "Sunny.",
+        "temp_max": 34,
+        "temp_min": 20
       }
     }
   },

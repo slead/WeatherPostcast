@@ -3,9 +3,9 @@
   "forecasts": {
     "2026-12-05": {
       "0": {
-        "forecast": "Cloudy. Slight chance of a shower in the morning and afternoon. Winds easterly 15 to 25 km/h turning south to southeasterly in the late morning.",
+        "forecast": "Cloudy. Winds southeasterly 20 to 25 km/h tending southerly 15 to 25 km/h in the early afternoon then becoming light in the late evening.",
         "icon_code": 4,
-        "precipitation_prob": "20%",
+        "precipitation_prob": "10%",
         "precis": "Cloudy.",
         "temp_max": 21,
         "temp_min": null
@@ -69,7 +69,7 @@
     },
     "2026-12-06": {
       "1": {
-        "forecast": "Cloudy. Slight chance of a shower. Winds southeasterly 20 to 30 km/h tending easterly 25 to 40 km/h in the morning.",
+        "forecast": "Cloudy. Slight chance of a shower. Winds southeasterly 20 to 30 km/h tending easterly 30 to 40 km/h in the middle of the day.",
         "icon_code": 4,
         "precipitation_prob": "20%",
         "precis": "Cloudy.",
@@ -127,9 +127,9 @@
     },
     "2026-12-07": {
       "2": {
-        "forecast": "Partly cloudy. Slight chance of a shower in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Winds east to northeasterly 35 to 50 km/h.",
+        "forecast": "Partly cloudy. Winds east to northeasterly 35 to 50 km/h.",
         "icon_code": 9,
-        "precipitation_prob": "20%",
+        "precipitation_prob": "10%",
         "precis": "Windy. Partly cloudy.",
         "temp_max": 24,
         "temp_min": 17
@@ -219,10 +219,10 @@
     },
     "2026-12-09": {
       "4": {
-        "forecast": "Partly cloudy. Medium chance of showers, most likely later in the day. The chance of a thunderstorm later in the day. Winds easterly 25 to 40 km/h tending northeasterly 20 to 25 km/h later.",
+        "forecast": "Partly cloudy. Medium chance of showers in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Winds easterly 25 to 40 km/h.",
         "icon_code": 17,
         "precipitation_prob": "40%",
-        "precis": "Possible shower.",
+        "precis": "Possible shower developing.",
         "temp_max": 27,
         "temp_min": 18
       },
@@ -253,7 +253,7 @@
     },
     "2026-12-10": {
       "5": {
-        "forecast": "Partly cloudy. Very high chance of showers, most likely later in the day. The chance of a thunderstorm. Winds east to northeasterly 15 to 25 km/h increasing to 30 km/h before shifting west to southwesterly 15 to 25 km/h during the day.",
+        "forecast": "Partly cloudy. Very high chance of showers, most likely later in the day. The chance of a thunderstorm. Winds northeast to southeasterly 20 to 30 km/h tending northwest to southwesterly 15 to 25 km/h during the day.",
         "icon_code": 16,
         "precipitation_prob": "90%",
         "precis": "Showers. Possible storm.",
@@ -279,7 +279,17 @@
     },
     "2026-12-11": {
       "6": {
-        "forecast": "Partly cloudy. Medium chance of showers, most likely during the morning. The chance of a thunderstorm. Winds west to northwesterly 15 to 20 km/h tending west to southwesterly 25 to 35 km/h during the morning.",
+        "forecast": "Medium chance of showers, most likely during the morning. Mostly sunny afternoon. Winds west to northwesterly 15 to 20 km/h tending west to southwesterly 25 to 40 km/h during the morning.",
+        "icon_code": 17,
+        "precipitation_prob": "40%",
+        "precis": "Possible shower.",
+        "temp_max": 23,
+        "temp_min": 16
+      }
+    },
+    "2026-12-12": {
+      "7": {
+        "forecast": "Partly cloudy. Medium chance of showers. Winds westerly 20 to 30 km/h tending southwesterly 25 to 35 km/h during the day.",
         "icon_code": 17,
         "precipitation_prob": "40%",
         "precis": "Possible shower.",

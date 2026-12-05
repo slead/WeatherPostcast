@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-05": {
       "0": {
-        "forecast": "Partly cloudy. The chance of a thunderstorm with little or no rainfall in the afternoon and evening. Winds north to northeasterly 15 to 20 km/h becoming light in the middle of the day then becoming northeast to southeasterly 15 to 20 km/h in the late afternoon.",
+        "forecast": "Mostly clear. Slight chance of a shower. The chance of a thunderstorm early this evening. Winds southeasterly 15 to 20 km/h tending easterly in the late afternoon then becoming light in the evening.",
         "icon_code": 3,
-        "precipitation_prob": "5%",
-        "precis": "Partly cloudy.",
+        "precipitation_prob": "20%",
+        "precis": "Mostly clear.",
         "temp_max": 44,
         "temp_min": null
       },
@@ -69,7 +69,7 @@
     },
     "2026-12-06": {
       "1": {
-        "forecast": "Sunny morning. The chance of a thunderstorm with little or no rainfall in the afternoon. Winds northeasterly 15 to 20 km/h tending northerly in the morning then becoming light in the middle of the day.",
+        "forecast": "Sunny morning. The chance of a thunderstorm with little or no rainfall in the afternoon and evening. Winds northeasterly 15 to 20 km/h tending northerly in the morning then becoming light in the middle of the day.",
         "icon_code": 3,
         "precipitation_prob": "5%",
         "precis": "Partly cloudy.",
@@ -127,7 +127,7 @@
     },
     "2026-12-07": {
       "2": {
-        "forecast": "Partly cloudy. Winds northwest to northeasterly 20 to 30 km/h becoming light during the day then becoming south to southeasterly 20 to 30 km/h during the afternoon.",
+        "forecast": "Partly cloudy. Winds northwest to northeasterly 15 to 25 km/h becoming light in the middle of the day then becoming southeast to southwesterly 25 to 35 km/h in the late afternoon.",
         "icon_code": 3,
         "precipitation_prob": "5%",
         "precis": "Partly cloudy.",
@@ -177,11 +177,11 @@
     },
     "2026-12-08": {
       "3": {
-        "forecast": "Mostly sunny morning. Slight chance of a shower in the afternoon. The chance of a thunderstorm in the afternoon. Winds southeasterly 25 to 35 km/h decreasing to 15 to 20 km/h during the day then tending southerly 20 to 30 km/h during the afternoon.",
+        "forecast": "Mostly sunny. Winds southeasterly 25 to 35 km/h decreasing to 20 to 30 km/h during the morning then tending southerly during the afternoon.",
         "icon_code": 3,
-        "precipitation_prob": "20%",
-        "precis": "Partly cloudy.",
-        "temp_max": 44,
+        "precipitation_prob": "5%",
+        "precis": "Mostly sunny.",
+        "temp_max": 43,
         "temp_min": 28
       },
       "4": {
@@ -285,6 +285,16 @@
         "precis": "Sunny.",
         "temp_max": 43,
         "temp_min": 25
+      }
+    },
+    "2026-12-12": {
+      "7": {
+        "forecast": "Sunny. Winds northeast to southeasterly 15 to 25 km/h tending southeast to southwesterly 15 to 20 km/h during the day.",
+        "icon_code": 1,
+        "precipitation_prob": "0%",
+        "precis": "Sunny.",
+        "temp_max": 46,
+        "temp_min": 27
       }
     }
   },
