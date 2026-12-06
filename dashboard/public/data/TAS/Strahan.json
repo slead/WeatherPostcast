@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-06": {
       "0": {
-        "forecast": "Cloudy. Very high chance of rain, with possible small hail at night. Winds northwesterly 30 to 40 km/h turning southwesterly in the late evening.",
+        "forecast": "Cloudy. Very high chance of rain, with possible small hail later tonight. Winds northwesterly 30 to 40 km/h turning southwesterly in the late evening.",
         "icon_code": 12,
-        "precipitation_prob": "100%",
-        "precis": "Rain increasing. Windy.",
+        "precipitation_prob": "95%",
+        "precis": "Rain. Windy.",
         "temp_max": 18,
         "temp_min": null
       },
@@ -69,7 +69,7 @@
     },
     "2026-12-07": {
       "1": {
-        "forecast": "Cloudy. High chance of showers, most likely in the morning with possible small hail. Winds southwesterly 30 to 40 km/h decreasing to 20 to 30 km/h in the late afternoon then tending westerly 15 to 20 km/h in the late evening.",
+        "forecast": "Cloudy. High chance of showers, most likely in the morning. Possible small hail in the morning and early afternoon. Winds southwesterly 30 to 40 km/h decreasing to 20 to 30 km/h in the late afternoon then tending westerly 15 to 20 km/h in the late evening.",
         "icon_code": 11,
         "precipitation_prob": "80%",
         "precis": "Showers easing. Wind easing.",
@@ -127,7 +127,7 @@
     },
     "2026-12-08": {
       "2": {
-        "forecast": "Cloudy. Very high chance of showers. Winds westerly 25 to 40 km/h.",
+        "forecast": "Cloudy. Very high chance of showers, with possible small hail in the afternoon and evening. Winds westerly 25 to 40 km/h.",
         "icon_code": 11,
         "precipitation_prob": "95%",
         "precis": "Showers. Becoming windy.",
@@ -177,7 +177,7 @@
     },
     "2026-12-09": {
       "3": {
-        "forecast": "Cloudy. Very high chance of showers. Winds westerly 30 to 45 km/h.",
+        "forecast": "Cloudy. Very high chance of showers, with possible small hail in the morning. Winds westerly 30 to 45 km/h.",
         "icon_code": 11,
         "precipitation_prob": "95%",
         "precis": "Showers. Becoming windy.",
@@ -271,7 +271,7 @@
     },
     "2026-12-12": {
       "6": {
-        "forecast": "Partly cloudy. Slight chance of a shower. Light winds becoming westerly 15 to 25 km/h during the day.",
+        "forecast": "Partly cloudy. Slight chance of a shower. Light winds becoming westerly 15 to 20 km/h during the day.",
         "icon_code": 3,
         "precipitation_prob": "30%",
         "precis": "Partly cloudy.",
@@ -285,6 +285,16 @@
         "precis": "Mostly sunny.",
         "temp_max": 22,
         "temp_min": 8
+      }
+    },
+    "2026-12-13": {
+      "7": {
+        "forecast": "Cloudy. Medium chance of showers, most likely later in the day. Winds north to northeasterly 15 to 20 km/h shifting westerly 15 to 25 km/h during the morning.",
+        "icon_code": 11,
+        "precipitation_prob": "50%",
+        "precis": "Shower or two.",
+        "temp_max": 20,
+        "temp_min": 11
       }
     }
   },

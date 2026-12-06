@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-06": {
       "0": {
-        "forecast": "Mostly sunny. Light winds.",
-        "icon_code": 1,
+        "forecast": "Clear. Light winds.",
+        "icon_code": 2,
         "precipitation_prob": "10%",
-        "precis": "Sunny.",
+        "precis": "Clear.",
         "temp_max": 31,
         "temp_min": null
       },
@@ -69,10 +69,10 @@
     },
     "2026-12-07": {
       "1": {
-        "forecast": "The chance of fog about the hinterland in the early morning. Mostly sunny day. Medium chance of showers, most likely at night. The chance of a thunderstorm in the late afternoon and evening. Light winds becoming northeasterly 15 to 20 km/h in the early afternoon then becoming light in the evening.",
-        "icon_code": 11,
+        "forecast": "Mostly sunny day. Medium chance of showers, most likely at night. The chance of a thunderstorm in the late afternoon and evening. Light winds becoming northeasterly 15 to 20 km/h in the early afternoon then becoming light in the evening.",
+        "icon_code": 16,
         "precipitation_prob": "50%",
-        "precis": "Late shower or two.",
+        "precis": "Showers. Possible late storm.",
         "temp_max": 31,
         "temp_min": 21
       },
@@ -127,7 +127,7 @@
     },
     "2026-12-08": {
       "2": {
-        "forecast": "Cloudy. High chance of showers. The chance of a thunderstorm. Winds southerly 15 to 20 km/h turning southeasterly 20 to 30 km/h during the morning then decreasing to 15 to 20 km/h during the afternoon.",
+        "forecast": "Cloudy. High chance of showers. The chance of a thunderstorm in the late afternoon and evening. Winds southerly 20 to 30 km/h turning southeasterly in the morning then decreasing to 15 to 20 km/h in the late afternoon.",
         "icon_code": 11,
         "precipitation_prob": "70%",
         "precis": "Shower or two.",
@@ -219,10 +219,10 @@
     },
     "2026-12-10": {
       "4": {
-        "forecast": "Mostly sunny morning. The chance of morning fog about the hinterland. Medium chance of showers, most likely later in the day. The chance of a thunderstorm later in the day. Light winds.",
-        "icon_code": 16,
+        "forecast": "Partly cloudy. The chance of morning fog about the hinterland. Medium chance of showers in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds.",
+        "icon_code": 17,
         "precipitation_prob": "40%",
-        "precis": "Possible shower or storm.",
+        "precis": "Possible shower.",
         "temp_max": 33,
         "temp_min": 22
       },
@@ -284,6 +284,16 @@
         "precipitation_prob": "40%",
         "precis": "Possible shower.",
         "temp_max": 31,
+        "temp_min": 23
+      }
+    },
+    "2026-12-13": {
+      "7": {
+        "forecast": "Partly cloudy. Medium chance of showers. Light winds becoming northeasterly 15 to 20 km/h during the day.",
+        "icon_code": 17,
+        "precipitation_prob": "40%",
+        "precis": "Possible shower.",
+        "temp_max": 30,
         "temp_min": 23
       }
     }

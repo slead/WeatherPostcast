@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-06": {
       "0": {
-        "forecast": "Mostly sunny. Winds easterly 15 to 20 km/h tending northeasterly 15 to 25 km/h in the early afternoon then tending northerly 15 to 20 km/h in the evening.",
-        "icon_code": 3,
-        "precipitation_prob": "10%",
-        "precis": "Mostly sunny.",
+        "forecast": "Clear. Winds northeasterly 20 to 25 km/h tending northerly 15 to 20 km/h in the evening.",
+        "icon_code": 2,
+        "precipitation_prob": "5%",
+        "precis": "Clear.",
         "temp_max": 30,
         "temp_min": null
       },
@@ -69,10 +69,10 @@
     },
     "2026-12-07": {
       "1": {
-        "forecast": "Sunny morning. High chance of showers, most likely in the late afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Damaging winds possible. Winds northerly 15 to 20 km/h tending northeasterly 20 to 25 km/h in the early afternoon then tending southeast to southwesterly 35 to 50 km/h in the late afternoon.",
+        "forecast": "Sunny morning. High chance of showers, most likely in the late afternoon and evening. The chance of a thunderstorm in the afternoon and evening, possibly severe with damaging winds, large hail and heavy rain which may lead to flash flooding in the afternoon and early evening. Damaging winds possible. Winds northerly 15 to 20 km/h shifting southerly 35 to 50 km/h in the late afternoon.",
         "icon_code": 16,
-        "precipitation_prob": "70%",
-        "precis": "Shower or two. Possible storm.",
+        "precipitation_prob": "80%",
+        "precis": "Showers. Possible storm.",
         "temp_max": 35,
         "temp_min": 21
       },
@@ -127,10 +127,10 @@
     },
     "2026-12-08": {
       "2": {
-        "forecast": "Cloudy. High chance of showers, most likely in the morning. Winds southeast to southwesterly 20 to 30 km/h tending east to southeasterly 15 to 20 km/h during the day then becoming light during the afternoon.",
+        "forecast": "Cloudy. High chance of showers, most likely in the morning. The chance of a thunderstorm in the evening. Winds southerly 20 to 30 km/h tending southeasterly 15 to 20 km/h in the middle of the day then becoming light in the early afternoon.",
         "icon_code": 11,
-        "precipitation_prob": "80%",
-        "precis": "Showers easing.",
+        "precipitation_prob": "70%",
+        "precis": "Shower or two.",
         "temp_max": 23,
         "temp_min": 17
       },
@@ -177,7 +177,7 @@
     },
     "2026-12-09": {
       "3": {
-        "forecast": "Partly cloudy. Medium chance of showers in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening. Winds north to northwesterly 15 to 25 km/h.",
+        "forecast": "Partly cloudy. Medium chance of showers in the morning and afternoon. The chance of a thunderstorm in the afternoon and evening, possibly severe with damaging winds, large hail and heavy rain which may lead to flash flooding. Winds north to northwesterly 15 to 25 km/h.",
         "icon_code": 16,
         "precipitation_prob": "60%",
         "precis": "Shower or two. Possible storm.",
@@ -219,7 +219,7 @@
     },
     "2026-12-10": {
       "4": {
-        "forecast": "Partly cloudy. Slight chance of a shower. Winds northwest to southwesterly 15 to 20 km/h tending east to southeasterly during the morning.",
+        "forecast": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm in the afternoon and evening. Winds northwest to southwesterly 15 to 20 km/h tending southeast to southwesterly during the morning then tending east to southeasterly during the day.",
         "icon_code": 3,
         "precipitation_prob": "30%",
         "precis": "Partly cloudy.",
@@ -285,6 +285,16 @@
         "precis": "Partly cloudy.",
         "temp_max": 30,
         "temp_min": 21
+      }
+    },
+    "2026-12-13": {
+      "7": {
+        "forecast": "Mostly sunny. Slight chance of a shower. Light winds becoming northwest to northeasterly 15 to 20 km/h during the morning.",
+        "icon_code": 3,
+        "precipitation_prob": "20%",
+        "precis": "Mostly sunny.",
+        "temp_max": 33,
+        "temp_min": 22
       }
     }
   },
