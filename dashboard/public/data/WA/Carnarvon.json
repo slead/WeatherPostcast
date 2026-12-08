@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-08": {
       "0": {
-        "forecast": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm in the morning and afternoon. Winds southwesterly 20 to 30 km/h tending southerly 20 to 25 km/h in the evening.",
+        "forecast": "Mostly sunny. The chance of a thunderstorm. Winds southwesterly 20 to 30 km/h tending southerly 20 to 25 km/h in the evening.",
         "icon_code": 3,
-        "precipitation_prob": "20%",
-        "precis": "Partly cloudy.",
+        "precipitation_prob": "10%",
+        "precis": "Mostly sunny.",
         "temp_max": 31,
         "temp_min": null
       },
@@ -69,9 +69,9 @@
     },
     "2026-12-09": {
       "1": {
-        "forecast": "Mostly sunny. Slight chance of a shower. The chance of a thunderstorm in the afternoon. Winds south to southeasterly 15 to 20 km/h turning southwesterly 20 to 30 km/h in the morning then tending southerly 20 to 25 km/h in the late evening.",
+        "forecast": "Mostly sunny. Winds south to southeasterly 15 to 20 km/h turning southwesterly 25 to 40 km/h in the morning then tending southerly 20 to 25 km/h in the late evening.",
         "icon_code": 3,
-        "precipitation_prob": "20%",
+        "precipitation_prob": "10%",
         "precis": "Mostly sunny.",
         "temp_max": 31,
         "temp_min": 24
@@ -127,7 +127,7 @@
     },
     "2026-12-10": {
       "2": {
-        "forecast": "Mostly sunny. Winds south to southwesterly 25 to 35 km/h.",
+        "forecast": "Mostly sunny. Winds south to southwesterly 20 to 30 km/h increasing to 25 to 40 km/h in the early afternoon.",
         "icon_code": 3,
         "precipitation_prob": "5%",
         "precis": "Mostly sunny.",
@@ -177,10 +177,10 @@
     },
     "2026-12-11": {
       "3": {
-        "forecast": "Mostly sunny. Winds south to southwesterly 20 to 30 km/h.",
+        "forecast": "Cloud clearing. Winds south to southwesterly 20 to 30 km/h.",
         "icon_code": 3,
         "precipitation_prob": "0%",
-        "precis": "Mostly sunny.",
+        "precis": "Cloud clearing.",
         "temp_max": 28,
         "temp_min": 21
       },
@@ -284,6 +284,16 @@
         "precipitation_prob": "0%",
         "precis": "Mostly sunny.",
         "temp_max": 27,
+        "temp_min": 21
+      }
+    },
+    "2026-12-15": {
+      "7": {
+        "forecast": "Mostly sunny. Winds south to southwesterly 20 to 30 km/h.",
+        "icon_code": 3,
+        "precipitation_prob": "5%",
+        "precis": "Mostly sunny.",
+        "temp_max": 28,
         "temp_min": 21
       }
     }
