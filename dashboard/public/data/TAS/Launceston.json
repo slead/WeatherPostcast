@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-09": {
       "0": {
-        "forecast": "Cloudy. Slight chance of a shower in the afternoon. Winds west to northwesterly 25 to 40 km/h.",
-        "icon_code": 9,
-        "precipitation_prob": "30%",
-        "precis": "Becoming windy. Cloudy.",
+        "forecast": "Cloudy. Winds northwesterly 20 to 25 km/h.",
+        "icon_code": 4,
+        "precipitation_prob": "5%",
+        "precis": "Cloudy.",
         "temp_max": 17,
         "temp_min": null
       },
@@ -73,7 +73,7 @@
         "icon_code": 4,
         "precipitation_prob": "10%",
         "precis": "Cloudy.",
-        "temp_max": 21,
+        "temp_max": 22,
         "temp_min": 11
       },
       "2": {
@@ -127,7 +127,7 @@
     },
     "2026-12-11": {
       "2": {
-        "forecast": "The chance of morning fog. Mostly sunny day. Winds northerly 15 to 20 km/h tending northwesterly 15 to 25 km/h during the morning then shifting east to northeasterly 15 to 20 km/h during the evening.",
+        "forecast": "The chance of fog in the early morning. Mostly sunny day. Winds north to northwesterly 15 to 20 km/h tending west to northwesterly in the middle of the day then becoming light in the evening.",
         "icon_code": 3,
         "precipitation_prob": "0%",
         "precis": "Mostly sunny.",
@@ -169,7 +169,7 @@
     },
     "2026-12-12": {
       "3": {
-        "forecast": "Partly cloudy. Light winds becoming north to northwesterly 15 to 25 km/h during the day then becoming light during the evening.",
+        "forecast": "Partly cloudy. Light winds becoming north to northwesterly 15 to 25 km/h during the morning then becoming light during the evening.",
         "icon_code": 3,
         "precipitation_prob": "10%",
         "precis": "Partly cloudy.",
@@ -211,11 +211,11 @@
     },
     "2026-12-13": {
       "4": {
-        "forecast": "Mostly sunny day. Slight chance of a shower later in the day. Light winds becoming north to northwesterly 15 to 25 km/h during the day.",
+        "forecast": "The chance of morning fog. Mostly sunny day. Light winds becoming north to northwesterly 15 to 25 km/h during the day.",
         "icon_code": 3,
-        "precipitation_prob": "20%",
+        "precipitation_prob": "10%",
         "precis": "Mostly sunny.",
-        "temp_max": 30,
+        "temp_max": 31,
         "temp_min": 12
       },
       "5": {
@@ -245,11 +245,11 @@
     },
     "2026-12-14": {
       "5": {
-        "forecast": "Partly cloudy. Slight chance of a shower during the morning. Winds northerly 15 to 20 km/h turning westerly 20 to 30 km/h during the day.",
+        "forecast": "Mostly sunny. Winds northerly 15 to 20 km/h turning westerly 20 to 30 km/h during the day.",
         "icon_code": 3,
         "precipitation_prob": "20%",
-        "precis": "Partly cloudy.",
-        "temp_max": 25,
+        "precis": "Mostly sunny.",
+        "temp_max": 26,
         "temp_min": 14
       },
       "6": {
@@ -271,12 +271,12 @@
     },
     "2026-12-15": {
       "6": {
-        "forecast": "Partly cloudy. Slight chance of a shower. Light winds becoming northwest to southwesterly 15 to 20 km/h during the day.",
+        "forecast": "Partly cloudy. Slight chance of a shower. Light winds becoming northwesterly 15 to 20 km/h during the day.",
         "icon_code": 3,
         "precipitation_prob": "20%",
         "precis": "Partly cloudy.",
-        "temp_max": 25,
-        "temp_min": 9
+        "temp_max": 26,
+        "temp_min": 10
       },
       "7": {
         "forecast": "Partly cloudy. Light winds becoming west to northwesterly 15 to 20 km/h during the day.",
@@ -285,6 +285,16 @@
         "precis": "Partly cloudy.",
         "temp_max": 25,
         "temp_min": 11
+      }
+    },
+    "2026-12-16": {
+      "7": {
+        "forecast": "Partly cloudy. Light winds becoming north to northwesterly 15 to 25 km/h during the day.",
+        "icon_code": 3,
+        "precipitation_prob": "10%",
+        "precis": "Partly cloudy.",
+        "temp_max": 25,
+        "temp_min": 12
       }
     }
   },
