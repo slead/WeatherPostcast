@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-10": {
       "0": {
-        "forecast": "Partly cloudy. High chance of showers, most likely in the afternoon. A thunderstorm likely in the afternoon and evening. Light winds.",
+        "forecast": "Partly cloudy. Medium chance of showers, becoming less likely early this evening. A thunderstorm likely. Light winds.",
         "icon_code": 16,
-        "precipitation_prob": "70%",
-        "precis": "Showers. Storm developing.",
+        "precipitation_prob": "40%",
+        "precis": "Possible shower. Storm.",
         "temp_max": 37,
         "temp_min": null
       },
@@ -69,11 +69,11 @@
     },
     "2026-12-11": {
       "1": {
-        "forecast": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm in the afternoon and early evening. Light winds.",
+        "forecast": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm. Light winds.",
         "icon_code": 16,
         "precipitation_prob": "20%",
         "precis": "Possible storm.",
-        "temp_max": 40,
+        "temp_max": 41,
         "temp_min": 25
       },
       "2": {
@@ -120,9 +120,9 @@
     "2026-12-12": {
       "2": {
         "forecast": "Mostly sunny. Slight chance of a shower. The chance of a thunderstorm in the afternoon. Light winds.",
-        "icon_code": 3,
+        "icon_code": 16,
         "precipitation_prob": "20%",
-        "precis": "Mostly sunny.",
+        "precis": "Possible afternoon storm.",
         "temp_max": 42,
         "temp_min": 26
       },
@@ -211,10 +211,10 @@
     },
     "2026-12-14": {
       "4": {
-        "forecast": "Sunny morning. Slight chance of a shower later in the day. The chance of a thunderstorm later in the day. Light winds becoming east to northeasterly 15 to 20 km/h during the day.",
-        "icon_code": 3,
+        "forecast": "Sunny morning. Slight chance of a shower in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds becoming easterly 15 to 20 km/h during the afternoon then turning north to northeasterly during the evening.",
+        "icon_code": 16,
         "precipitation_prob": "20%",
-        "precis": "Partly cloudy.",
+        "precis": "Sunny morning. Possible storm.",
         "temp_max": 43,
         "temp_min": 27
       },
@@ -283,6 +283,16 @@
         "icon_code": 16,
         "precipitation_prob": "40%",
         "precis": "Possible shower or storm.",
+        "temp_max": 39,
+        "temp_min": 25
+      }
+    },
+    "2026-12-17": {
+      "7": {
+        "forecast": "Partly cloudy. Medium chance of showers, most likely later in the day. The chance of a thunderstorm. Light winds becoming easterly 15 to 20 km/h during the day.",
+        "icon_code": 16,
+        "precipitation_prob": "60%",
+        "precis": "Shower or two. Possible storm.",
         "temp_max": 39,
         "temp_min": 25
       }

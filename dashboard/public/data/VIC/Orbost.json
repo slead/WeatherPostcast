@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-10": {
       "0": {
-        "forecast": "Partly cloudy. Winds west to southwesterly 15 to 25 km/h tending south to southwesterly 15 to 20 km/h in the middle of the day then becoming light in the evening.",
-        "icon_code": 3,
+        "forecast": "Clear. Winds southerly 15 to 20 km/h becoming light in the evening.",
+        "icon_code": 2,
         "precipitation_prob": "0%",
-        "precis": "Cloud clearing.",
+        "precis": "Clear.",
         "temp_max": 21,
         "temp_min": null
       },
@@ -169,11 +169,11 @@
     },
     "2026-12-13": {
       "3": {
-        "forecast": "Sunny morning. Slight chance of a shower in the afternoon and evening. The chance of a thunderstorm in the afternoon. Light winds.",
+        "forecast": "Sunny morning. Slight chance of a shower in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds.",
         "icon_code": 3,
         "precipitation_prob": "30%",
         "precis": "Partly cloudy.",
-        "temp_max": 34,
+        "temp_max": 33,
         "temp_min": 18
       },
       "4": {
@@ -211,10 +211,10 @@
     },
     "2026-12-14": {
       "4": {
-        "forecast": "Partly cloudy. Medium chance of showers during the morning. Light winds.",
-        "icon_code": 17,
-        "precipitation_prob": "40%",
-        "precis": "Possible morning shower.",
+        "forecast": "Partly cloudy. Slight chance of a shower in the morning. The chance of a thunderstorm in the afternoon. Light winds.",
+        "icon_code": 3,
+        "precipitation_prob": "30%",
+        "precis": "Partly cloudy.",
         "temp_max": 24,
         "temp_min": 18
       },
@@ -285,6 +285,16 @@
         "precis": "Partly cloudy.",
         "temp_max": 23,
         "temp_min": 12
+      }
+    },
+    "2026-12-17": {
+      "7": {
+        "forecast": "Mostly sunny day. Slight chance of a shower later in the day. Light winds.",
+        "icon_code": 3,
+        "precipitation_prob": "20%",
+        "precis": "Mostly sunny.",
+        "temp_max": 29,
+        "temp_min": 13
       }
     }
   },
