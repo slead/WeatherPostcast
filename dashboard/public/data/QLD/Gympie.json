@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-11": {
       "0": {
-        "forecast": "Partly cloudy. Medium chance of showers in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds.",
-        "icon_code": 17,
-        "precipitation_prob": "40%",
-        "precis": "Possible shower developing.",
+        "forecast": "Mostly clear. Slight chance of a shower early this evening. The chance of a thunderstorm early this evening. Light winds.",
+        "icon_code": 3,
+        "precipitation_prob": "20%",
+        "precis": "Mostly clear.",
         "temp_max": 34,
         "temp_min": 22
       },
@@ -61,7 +61,7 @@
     },
     "2026-12-12": {
       "1": {
-        "forecast": "Mostly sunny morning. Slight chance of a shower in the afternoon. The chance of a thunderstorm in the afternoon and evening. Light winds.",
+        "forecast": "Mostly sunny morning. Slight chance of a shower in the afternoon. Light winds.",
         "icon_code": 3,
         "precipitation_prob": "20%",
         "precis": "Partly cloudy.",
@@ -211,10 +211,10 @@
     },
     "2026-12-15": {
       "4": {
-        "forecast": "Mostly sunny. Light winds.",
+        "forecast": "Partly cloudy. Light winds.",
         "icon_code": 3,
         "precipitation_prob": "10%",
-        "precis": "Mostly sunny.",
+        "precis": "Partly cloudy.",
         "temp_max": 36,
         "temp_min": 21
       },
@@ -285,6 +285,16 @@
         "precis": "Possible shower.",
         "temp_max": 33,
         "temp_min": 22
+      }
+    },
+    "2026-12-18": {
+      "7": {
+        "forecast": "Partly cloudy. Medium chance of showers. The chance of a thunderstorm. Light winds.",
+        "icon_code": 11,
+        "precipitation_prob": "50%",
+        "precis": "Shower or two.",
+        "temp_max": 33,
+        "temp_min": 21
       }
     }
   },
