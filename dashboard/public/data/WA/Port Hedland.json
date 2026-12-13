@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-13": {
       "0": {
-        "forecast": "Mostly sunny. Winds west to northwesterly 25 to 35 km/h.",
-        "icon_code": 3,
+        "forecast": "Sunny. Winds west to northwesterly 25 to 35 km/h.",
+        "icon_code": 1,
         "precipitation_prob": "10%",
-        "precis": "Mostly sunny.",
+        "precis": "Sunny.",
         "temp_max": 38,
         "temp_min": 27
       },
@@ -69,12 +69,12 @@
     },
     "2026-12-14": {
       "1": {
-        "forecast": "Sunny. Winds west to northwesterly 25 to 35 km/h.",
+        "forecast": "Sunny. Winds west to northwesterly 25 to 40 km/h.",
         "icon_code": 1,
         "precipitation_prob": "10%",
         "precis": "Sunny.",
-        "temp_max": 39,
-        "temp_min": 27
+        "temp_max": 38,
+        "temp_min": 26
       },
       "2": {
         "forecast": "Sunny. Winds west to northwesterly 25 to 35 km/h.",
@@ -127,7 +127,7 @@
     },
     "2026-12-15": {
       "2": {
-        "forecast": "Sunny. Winds northwesterly 25 to 35 km/h.",
+        "forecast": "Sunny. Winds northwesterly 25 to 35 km/h tending northerly 15 to 20 km/h in the late evening.",
         "icon_code": 1,
         "precipitation_prob": "5%",
         "precis": "Sunny.",
@@ -177,9 +177,9 @@
     },
     "2026-12-16": {
       "3": {
-        "forecast": "Sunny. Winds north to northwesterly 20 to 30 km/h.",
+        "forecast": "Sunny. Winds north to northwesterly 20 to 30 km/h becoming light during the evening.",
         "icon_code": 1,
-        "precipitation_prob": "5%",
+        "precipitation_prob": "10%",
         "precis": "Sunny.",
         "temp_max": 35,
         "temp_min": 26
@@ -219,11 +219,11 @@
     },
     "2026-12-17": {
       "4": {
-        "forecast": "Mostly sunny. Light winds becoming north to northwesterly 20 to 30 km/h during the morning.",
-        "icon_code": 3,
+        "forecast": "Sunny. Light winds becoming north to northwesterly 20 to 30 km/h during the morning then tending west to northwesterly during the afternoon.",
+        "icon_code": 1,
         "precipitation_prob": "10%",
-        "precis": "Mostly sunny.",
-        "temp_max": 36,
+        "precis": "Sunny.",
+        "temp_max": 37,
         "temp_min": 25
       },
       "5": {
@@ -253,10 +253,10 @@
     },
     "2026-12-18": {
       "5": {
-        "forecast": "Mostly sunny. Slight chance of a shower. The chance of a thunderstorm later in the day. Winds west to southwesterly 15 to 20 km/h tending west to northwesterly 20 to 30 km/h during the morning.",
-        "icon_code": 3,
+        "forecast": "Sunny morning. Slight chance of a shower later in the day. Winds west to southwesterly 15 to 20 km/h tending west to northwesterly 25 to 35 km/h during the morning.",
+        "icon_code": 1,
         "precipitation_prob": "20%",
-        "precis": "Mostly sunny.",
+        "precis": "Sunny.",
         "temp_max": 38,
         "temp_min": 26
       },
@@ -279,11 +279,11 @@
     },
     "2026-12-19": {
       "6": {
-        "forecast": "Mostly sunny. Medium chance of showers. The chance of a thunderstorm later in the day. Light winds becoming north to northwesterly 20 to 30 km/h during the morning.",
+        "forecast": "Mostly sunny. Medium chance of showers. The chance of a thunderstorm. Winds west to southwesterly 15 to 20 km/h tending west to northwesterly 20 to 30 km/h during the morning.",
         "icon_code": 17,
         "precipitation_prob": "40%",
         "precis": "Possible shower.",
-        "temp_max": 38,
+        "temp_max": 39,
         "temp_min": 27
       },
       "7": {
@@ -292,6 +292,16 @@
         "precipitation_prob": "30%",
         "precis": "Mostly sunny.",
         "temp_max": 39,
+        "temp_min": 27
+      }
+    },
+    "2026-12-20": {
+      "7": {
+        "forecast": "Partly cloudy. Medium chance of showers. Winds north to northeasterly 15 to 25 km/h turning northwesterly later.",
+        "icon_code": 11,
+        "precipitation_prob": "50%",
+        "precis": "Shower or two.",
+        "temp_max": 37,
         "temp_min": 27
       }
     }
