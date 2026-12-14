@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-14": {
       "0": {
-        "forecast": "Partly cloudy. Winds southerly 15 to 20 km/h becoming light in the middle of the day.",
-        "icon_code": 3,
-        "precipitation_prob": "5%",
-        "precis": "Cloud clearing.",
+        "forecast": "Clear. Light winds.",
+        "icon_code": 2,
+        "precipitation_prob": "0%",
+        "precis": "Clear.",
         "temp_max": 23,
         "temp_min": 18
       },
@@ -74,7 +74,7 @@
         "precipitation_prob": "20%",
         "precis": "Cloudy.",
         "temp_max": 21,
-        "temp_min": 12
+        "temp_min": 13
       },
       "2": {
         "forecast": "Cloudy. The chance of fog in the early morning. Slight chance of a shower in the morning and early afternoon. Light winds.",
@@ -127,10 +127,10 @@
     },
     "2026-12-16": {
       "2": {
-        "forecast": "Partly cloudy. Light winds.",
+        "forecast": "Cloud clearing. Light winds.",
         "icon_code": 3,
         "precipitation_prob": "5%",
-        "precis": "Partly cloudy.",
+        "precis": "Cloud clearing.",
         "temp_max": 23,
         "temp_min": 11
       },
@@ -177,12 +177,12 @@
     },
     "2026-12-17": {
       "3": {
-        "forecast": "Mostly sunny morning. Slight chance of a shower in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds.",
-        "icon_code": 3,
-        "precipitation_prob": "20%",
-        "precis": "Mostly sunny.",
-        "temp_max": 30,
-        "temp_min": 12
+        "forecast": "The chance of morning fog. Sunny day. Light winds.",
+        "icon_code": 1,
+        "precipitation_prob": "10%",
+        "precis": "Sunny.",
+        "temp_max": 29,
+        "temp_min": 13
       },
       "4": {
         "forecast": "Mostly sunny. The chance of morning fog. Slight chance of a shower in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds.",
@@ -293,6 +293,16 @@
         "precis": "Sunny.",
         "temp_max": 26,
         "temp_min": 11
+      }
+    },
+    "2026-12-21": {
+      "7": {
+        "forecast": "Sunny. Light winds.",
+        "icon_code": 1,
+        "precipitation_prob": "5%",
+        "precis": "Sunny.",
+        "temp_max": 33,
+        "temp_min": 13
       }
     }
   },
