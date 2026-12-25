@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-25": {
       "0": {
-        "forecast": "Sunny. Winds southerly 15 to 20 km/h tending southeasterly 15 to 25 km/h in the early morning then becoming light in the evening.",
-        "icon_code": 1,
+        "forecast": "Clear. Winds southeasterly 15 to 25 km/h becoming light in the evening.",
+        "icon_code": 2,
         "precipitation_prob": "0%",
-        "precis": "Sunny.",
+        "precis": "Clear.",
         "temp_max": 36,
         "temp_min": 18
       },
@@ -177,12 +177,12 @@
     },
     "2026-12-28": {
       "3": {
-        "forecast": "Sunny. Light winds.",
-        "icon_code": 1,
+        "forecast": "Mostly sunny. Light winds.",
+        "icon_code": 3,
         "precipitation_prob": "0%",
-        "precis": "Sunny.",
-        "temp_max": 42,
-        "temp_min": 22
+        "precis": "Mostly sunny.",
+        "temp_max": 41,
+        "temp_min": 23
       },
       "4": {
         "forecast": "Sunny. Light winds.",
@@ -223,8 +223,8 @@
         "icon_code": 3,
         "precipitation_prob": "10%",
         "precis": "Mostly sunny.",
-        "temp_max": 42,
-        "temp_min": 25
+        "temp_max": 43,
+        "temp_min": 24
       },
       "5": {
         "forecast": "Mostly sunny. Light winds.",
@@ -253,10 +253,10 @@
     },
     "2026-12-30": {
       "5": {
-        "forecast": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm. Light winds.",
+        "forecast": "Mostly sunny. Slight chance of a shower. The chance of a thunderstorm later in the day. Light winds.",
         "icon_code": 3,
-        "precipitation_prob": "30%",
-        "precis": "Partly cloudy.",
+        "precipitation_prob": "20%",
+        "precis": "Mostly sunny.",
         "temp_max": 41,
         "temp_min": 25
       },
@@ -283,7 +283,7 @@
         "icon_code": 3,
         "precipitation_prob": "20%",
         "precis": "Partly cloudy.",
-        "temp_max": 39,
+        "temp_max": 40,
         "temp_min": 25
       },
       "7": {
@@ -293,6 +293,16 @@
         "precis": "Sunny.",
         "temp_max": 41,
         "temp_min": 25
+      }
+    },
+    "2027-01-01": {
+      "7": {
+        "forecast": "Sunny. Light winds becoming south to southeasterly 15 to 20 km/h during the morning.",
+        "icon_code": 1,
+        "precipitation_prob": "10%",
+        "precis": "Sunny.",
+        "temp_max": 41,
+        "temp_min": 23
       }
     }
   },
