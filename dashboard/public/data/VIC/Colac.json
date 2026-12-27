@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-27": {
       "0": {
-        "forecast": "Cloudy. Slight chance of a shower during the morning and afternoon. Light winds.",
-        "icon_code": 4,
-        "precipitation_prob": "30%",
-        "precis": "Cloudy.",
+        "forecast": "Partly cloudy. Light winds.",
+        "icon_code": 3,
+        "precipitation_prob": "10%",
+        "precis": "Partly cloudy.",
         "temp_max": 28,
         "temp_min": 16
       },
@@ -69,12 +69,12 @@
     },
     "2026-12-28": {
       "1": {
-        "forecast": "The chance of fog in the early morning. Sunny day. Light winds.",
-        "icon_code": 1,
+        "forecast": "The chance of fog in the early morning. Mostly sunny day. Light winds becoming north to northwesterly 15 to 20 km/h in the late afternoon then turning east to northeasterly in the evening.",
+        "icon_code": 3,
         "precipitation_prob": "5%",
-        "precis": "Sunny.",
+        "precis": "Mostly sunny.",
         "temp_max": 35,
-        "temp_min": 14
+        "temp_min": 15
       },
       "2": {
         "forecast": "The chance of fog in the early morning. Sunny day. Light winds becoming northeasterly 15 to 20 km/h in the late afternoon then tending easterly in the evening.",
@@ -127,12 +127,12 @@
     },
     "2026-12-29": {
       "2": {
-        "forecast": "Mostly sunny morning. The chance of a thunderstorm with little or no rainfall in the afternoon and evening, possibly severe with damaging winds. Light winds becoming northwest to northeasterly 25 to 35 km/h during the morning then tending northwest to southwesterly during the evening.",
-        "icon_code": 3,
+        "forecast": "Mostly sunny morning. The chance of a thunderstorm with little or no rainfall in the afternoon, possibly severe with damaging winds. Damaging winds possible. Winds north to northeasterly 15 to 25 km/h tending north to northwesterly 35 to 55 km/h in the morning then tending northwest to southwesterly in the evening.",
+        "icon_code": 9,
         "precipitation_prob": "10%",
-        "precis": "Partly cloudy.",
-        "temp_max": 38,
-        "temp_min": 18
+        "precis": "Afternoon cold change. Windy.",
+        "temp_max": 39,
+        "temp_min": 19
       },
       "3": {
         "forecast": "Mostly sunny morning. The chance of a thunderstorm with little or no rainfall in the afternoon, possibly severe with damaging winds. Winds north to northeasterly 25 to 35 km/h tending north to northwesterly 30 to 40 km/h during the morning then tending northwest to southwesterly 25 to 40 km/h during the afternoon.",
@@ -177,12 +177,12 @@
     },
     "2026-12-30": {
       "3": {
-        "forecast": "Cloudy. Medium chance of showers, most likely in the morning and afternoon. Winds westerly 20 to 30 km/h tending southwesterly during the afternoon then becoming light during the evening.",
+        "forecast": "Cloudy. High chance of showers, most likely in the morning and afternoon. Winds westerly 20 to 30 km/h tending southwesterly during the day then becoming light during the evening.",
         "icon_code": 11,
-        "precipitation_prob": "60%",
+        "precipitation_prob": "70%",
         "precis": "Shower or two.",
         "temp_max": 20,
-        "temp_min": 14
+        "temp_min": 13
       },
       "4": {
         "forecast": "Cloudy. Medium chance of showers, most likely in the morning and afternoon. Winds westerly 20 to 30 km/h tending southwesterly during the afternoon.",
@@ -219,10 +219,10 @@
     },
     "2026-12-31": {
       "4": {
-        "forecast": "Cloudy. Medium chance of showers, most likely during the morning. Light winds becoming southwesterly 15 to 25 km/h during the morning.",
-        "icon_code": 11,
-        "precipitation_prob": "50%",
-        "precis": "Shower or two.",
+        "forecast": "Cloudy. Medium chance of showers in the morning and afternoon. Light winds becoming southwesterly 15 to 25 km/h during the morning then becoming light during the evening.",
+        "icon_code": 17,
+        "precipitation_prob": "40%",
+        "precis": "Possible shower.",
         "temp_max": 19,
         "temp_min": 10
       },
@@ -253,7 +253,7 @@
     },
     "2027-01-01": {
       "5": {
-        "forecast": "Cloudy. Slight chance of a shower. Light winds becoming southwesterly 15 to 20 km/h during the day.",
+        "forecast": "Cloudy. Slight chance of a shower. Winds southwesterly 15 to 20 km/h tending southerly later.",
         "icon_code": 4,
         "precipitation_prob": "20%",
         "precis": "Cloudy.",
@@ -279,7 +279,7 @@
     },
     "2027-01-02": {
       "6": {
-        "forecast": "Partly cloudy. Light winds becoming southwesterly 15 to 20 km/h during the day.",
+        "forecast": "Partly cloudy. Light winds becoming southwesterly 15 to 25 km/h during the day.",
         "icon_code": 3,
         "precipitation_prob": "10%",
         "precis": "Partly cloudy.",
@@ -293,6 +293,16 @@
         "precis": "Partly cloudy.",
         "temp_max": 24,
         "temp_min": 9
+      }
+    },
+    "2027-01-03": {
+      "7": {
+        "forecast": "Cloudy. Slight chance of a shower. Light winds becoming southwesterly 15 to 25 km/h during the day.",
+        "icon_code": 4,
+        "precipitation_prob": "20%",
+        "precis": "Cloudy.",
+        "temp_max": 23,
+        "temp_min": 11
       }
     }
   },
