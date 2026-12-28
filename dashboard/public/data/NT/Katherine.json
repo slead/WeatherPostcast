@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-28": {
       "0": {
-        "forecast": "Mostly sunny. Light winds.",
+        "forecast": "Mostly clear. Light winds.",
         "icon_code": 3,
-        "precipitation_prob": "10%",
-        "precis": "Mostly sunny.",
+        "precipitation_prob": "5%",
+        "precis": "Mostly clear.",
         "temp_max": 39,
         "temp_min": 25
       },
@@ -69,7 +69,7 @@
     },
     "2026-12-29": {
       "1": {
-        "forecast": "Sunny morning. Slight chance of a shower in the afternoon and evening. The chance of a thunderstorm in the late afternoon and evening. Light winds.",
+        "forecast": "Sunny morning. Slight chance of a shower in the afternoon and evening. The chance of a thunderstorm in the late afternoon and evening. Light winds becoming northerly 15 to 20 km/h in the late evening.",
         "icon_code": 3,
         "precipitation_prob": "30%",
         "precis": "Partly cloudy.",
@@ -127,7 +127,7 @@
     },
     "2026-12-30": {
       "2": {
-        "forecast": "Sunny morning. Medium chance of showers in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds.",
+        "forecast": "Sunny morning. Medium chance of showers in the late afternoon and evening. The chance of a thunderstorm in the late afternoon and evening. Winds northwesterly 15 to 20 km/h becoming light before dawn.",
         "icon_code": 16,
         "precipitation_prob": "40%",
         "precis": "Possible shower or storm.",
@@ -177,11 +177,11 @@
     },
     "2026-12-31": {
       "3": {
-        "forecast": "Sunny morning. Medium chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the afternoon and evening. Light winds.",
+        "forecast": "Mostly sunny morning. High chance of showers, most likely in the afternoon and evening. A thunderstorm likely in the afternoon and evening. Light winds.",
         "icon_code": 16,
-        "precipitation_prob": "60%",
-        "precis": "Shower or two. Possible storm.",
-        "temp_max": 40,
+        "precipitation_prob": "70%",
+        "precis": "Showers. Storm developing.",
+        "temp_max": 39,
         "temp_min": 27
       },
       "4": {
@@ -219,11 +219,11 @@
     },
     "2027-01-01": {
       "4": {
-        "forecast": "Partly cloudy. Medium chance of showers, most likely later in the day. The chance of a thunderstorm later in the day. Light winds.",
-        "icon_code": 11,
-        "precipitation_prob": "50%",
-        "precis": "Shower or two.",
-        "temp_max": 38,
+        "forecast": "Partly cloudy. Medium chance of showers. The chance of a thunderstorm in the afternoon and evening. Light winds.",
+        "icon_code": 16,
+        "precipitation_prob": "60%",
+        "precis": "Shower or two. Possible storm.",
+        "temp_max": 37,
         "temp_min": 25
       },
       "5": {
@@ -256,8 +256,8 @@
         "forecast": "Mostly sunny morning. Slight chance of a shower later in the day. The chance of a thunderstorm later in the day. Light winds.",
         "icon_code": 3,
         "precipitation_prob": "30%",
-        "precis": "Mostly sunny.",
-        "temp_max": 39,
+        "precis": "Partly cloudy.",
+        "temp_max": 38,
         "temp_min": 25
       },
       "6": {
@@ -279,11 +279,11 @@
     },
     "2027-01-03": {
       "6": {
-        "forecast": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm later in the day. Light winds.",
+        "forecast": "Partly cloudy. Slight chance of a shower. Light winds.",
         "icon_code": 3,
         "precipitation_prob": "20%",
         "precis": "Partly cloudy.",
-        "temp_max": 39,
+        "temp_max": 38,
         "temp_min": 25
       },
       "7": {
@@ -293,6 +293,16 @@
         "precis": "Mostly sunny.",
         "temp_max": 39,
         "temp_min": 24
+      }
+    },
+    "2027-01-04": {
+      "7": {
+        "forecast": "Partly cloudy. Slight chance of a shower. Light winds.",
+        "icon_code": 3,
+        "precipitation_prob": "20%",
+        "precis": "Partly cloudy.",
+        "temp_max": 39,
+        "temp_min": 25
       }
     }
   },
