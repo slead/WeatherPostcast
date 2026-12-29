@@ -3,10 +3,10 @@
   "forecasts": {
     "2026-12-29": {
       "0": {
-        "forecast": "Sunny. Winds northwesterly 20 to 30 km/h tending northerly 15 to 25 km/h in the evening.",
-        "icon_code": 1,
+        "forecast": "Clear. Winds northwesterly 20 to 30 km/h tending northerly 15 to 25 km/h in the evening.",
+        "icon_code": 2,
         "precipitation_prob": "5%",
-        "precis": "Sunny.",
+        "precis": "Clear.",
         "temp_max": 36,
         "temp_min": null
       },
@@ -69,10 +69,10 @@
     },
     "2026-12-30": {
       "1": {
-        "forecast": "Mostly sunny. Slight chance of a shower. Winds north to northwesterly 20 to 30 km/h tending west to northwesterly 25 to 35 km/h in the middle of the day then shifting east to northeasterly 15 to 20 km/h in the late evening.",
+        "forecast": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm in the morning and afternoon. Light winds becoming northwesterly 20 to 30 km/h in the morning then shifting east to northeasterly 15 to 20 km/h in the late evening.",
         "icon_code": 3,
         "precipitation_prob": "20%",
-        "precis": "Mostly sunny.",
+        "precis": "Partly cloudy.",
         "temp_max": 31,
         "temp_min": 19
       },
@@ -127,7 +127,7 @@
     },
     "2026-12-31": {
       "2": {
-        "forecast": "Partly cloudy. High chance of showers, most likely in the afternoon and evening. Winds easterly 15 to 20 km/h turning northerly during the day then becoming light during the evening.",
+        "forecast": "Partly cloudy. High chance of showers, most likely in the afternoon and evening. The chance of a thunderstorm in the late afternoon and evening. Winds east to northeasterly 15 to 20 km/h becoming light in the late evening.",
         "icon_code": 11,
         "precipitation_prob": "80%",
         "precis": "Showers increasing.",
@@ -177,10 +177,10 @@
     },
     "2027-01-01": {
       "3": {
-        "forecast": "Slight chance of a shower in the morning. Mostly sunny day. Light winds becoming northwest to northeasterly 15 to 20 km/h during the afternoon then tending easterly during the evening.",
+        "forecast": "Partly cloudy. Light winds becoming northwest to northeasterly 15 to 20 km/h during the afternoon then tending easterly during the evening.",
         "icon_code": 3,
-        "precipitation_prob": "20%",
-        "precis": "Mostly sunny.",
+        "precipitation_prob": "10%",
+        "precis": "Partly cloudy.",
         "temp_max": 25,
         "temp_min": 9
       },
@@ -219,7 +219,7 @@
     },
     "2027-01-02": {
       "4": {
-        "forecast": "Cloud clearing. Light winds becoming north to northwesterly 15 to 20 km/h during the day.",
+        "forecast": "Cloud clearing. Light winds becoming north to northwesterly 15 to 20 km/h during the afternoon then becoming light during the evening.",
         "icon_code": 3,
         "precipitation_prob": "5%",
         "precis": "Cloud clearing.",
@@ -279,7 +279,7 @@
     },
     "2027-01-04": {
       "6": {
-        "forecast": "Partly cloudy. Light winds becoming northerly 15 to 20 km/h during the day.",
+        "forecast": "Partly cloudy. Light winds becoming north to northwesterly 15 to 20 km/h during the day.",
         "icon_code": 3,
         "precipitation_prob": "20%",
         "precis": "Partly cloudy.",
@@ -292,6 +292,16 @@
         "precipitation_prob": "20%",
         "precis": "Partly cloudy.",
         "temp_max": 32,
+        "temp_min": 13
+      }
+    },
+    "2027-01-05": {
+      "7": {
+        "forecast": "Mostly sunny. Light winds becoming west to northwesterly 15 to 25 km/h during the day.",
+        "icon_code": 3,
+        "precipitation_prob": "10%",
+        "precis": "Mostly sunny.",
+        "temp_max": 35,
         "temp_min": 13
       }
     }
