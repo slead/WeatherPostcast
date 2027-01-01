@@ -3,10 +3,10 @@
   "forecasts": {
     "2027-01-01": {
       "0": {
-        "forecast": "Mostly sunny. Slight chance of a shower at night. Winds southerly 25 to 40 km/h.",
+        "forecast": "Mostly clear. Slight chance of a shower, most likely later tonight. Winds southerly 25 to 40 km/h decreasing to 15 to 25 km/h in the late evening.",
         "icon_code": 3,
         "precipitation_prob": "20%",
-        "precis": "Mostly sunny.",
+        "precis": "Mostly clear.",
         "temp_max": 25,
         "temp_min": null
       },
@@ -127,9 +127,9 @@
     },
     "2027-01-03": {
       "2": {
-        "forecast": "Mostly sunny. Slight chance of a shower. The chance of a thunderstorm in the afternoon. Winds northwest to northeasterly 15 to 20 km/h tending east to northeasterly 15 to 25 km/h during the day then becoming light during the evening.",
+        "forecast": "Sunny morning. The chance of a thunderstorm in the afternoon. Winds northwest to northeasterly 15 to 20 km/h tending east to northeasterly 15 to 25 km/h in the middle of the day then becoming light in the late evening.",
         "icon_code": 3,
-        "precipitation_prob": "20%",
+        "precipitation_prob": "10%",
         "precis": "Mostly sunny.",
         "temp_max": 31,
         "temp_min": 17
@@ -177,7 +177,7 @@
     },
     "2027-01-04": {
       "3": {
-        "forecast": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm in the afternoon. Light winds becoming southeasterly 15 to 20 km/h during the day then tending easterly during the afternoon.",
+        "forecast": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm in the afternoon. Light winds becoming south to southeasterly 15 to 20 km/h during the morning then tending east to southeasterly during the afternoon.",
         "icon_code": 3,
         "precipitation_prob": "20%",
         "precis": "Partly cloudy.",
@@ -219,7 +219,7 @@
     },
     "2027-01-05": {
       "4": {
-        "forecast": "Partly cloudy. Slight chance of a shower. Light winds becoming east to northeasterly 15 to 25 km/h during the day.",
+        "forecast": "Partly cloudy. Slight chance of a shower. The chance of a thunderstorm in the afternoon. Light winds becoming east to northeasterly 15 to 25 km/h during the day.",
         "icon_code": 3,
         "precipitation_prob": "20%",
         "precis": "Partly cloudy.",
@@ -293,6 +293,16 @@
         "precis": "Sunny.",
         "temp_max": 35,
         "temp_min": 21
+      }
+    },
+    "2027-01-08": {
+      "7": {
+        "forecast": "Cloud clearing. Winds south to southwesterly 15 to 20 km/h shifting east to northeasterly 20 to 30 km/h during the day.",
+        "icon_code": 3,
+        "precipitation_prob": "10%",
+        "precis": "Cloud clearing.",
+        "temp_max": 31,
+        "temp_min": 20
       }
     }
   },

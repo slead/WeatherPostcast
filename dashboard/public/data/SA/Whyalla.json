@@ -3,10 +3,10 @@
   "forecasts": {
     "2027-01-01": {
       "0": {
-        "forecast": "Cloud clearing. Winds southeasterly 15 to 25 km/h tending southerly 25 to 35 km/h in the middle of the day.",
-        "icon_code": 3,
+        "forecast": "Clear. Winds southerly 25 to 35 km/h.",
+        "icon_code": 2,
         "precipitation_prob": "0%",
-        "precis": "Cloud clearing.",
+        "precis": "Clear.",
         "temp_max": 25,
         "temp_min": null
       },
@@ -177,7 +177,7 @@
     },
     "2027-01-04": {
       "3": {
-        "forecast": "Sunny. Winds southeast to southwesterly 15 to 25 km/h becoming southeasterly 25 to 30 km/h during the afternoon then tending southerly during the evening.",
+        "forecast": "Sunny. Winds southeast to southwesterly 15 to 25 km/h becoming southeasterly 25 to 30 km/h during the afternoon then tending southerly 25 to 35 km/h during the evening.",
         "icon_code": 1,
         "precipitation_prob": "0%",
         "precis": "Sunny.",
@@ -219,7 +219,7 @@
     },
     "2027-01-05": {
       "4": {
-        "forecast": "Sunny. Winds south to southwesterly 15 to 25 km/h shifting northeasterly 20 to 30 km/h during the morning.",
+        "forecast": "Sunny. Winds south to southwesterly 15 to 25 km/h tending northeasterly 20 to 30 km/h during the morning then tending south to southeasterly 20 to 25 km/h during the evening.",
         "icon_code": 1,
         "precipitation_prob": "0%",
         "precis": "Sunny.",
@@ -253,7 +253,7 @@
     },
     "2027-01-06": {
       "5": {
-        "forecast": "Sunny. Winds west to southwesterly 15 to 20 km/h turning southerly 25 to 40 km/h during the morning.",
+        "forecast": "Sunny. Winds west to southwesterly 15 to 20 km/h turning southerly 30 to 45 km/h during the morning.",
         "icon_code": 9,
         "precipitation_prob": "5%",
         "precis": "Becoming windy. Sunny.",
@@ -292,6 +292,16 @@
         "precipitation_prob": "5%",
         "precis": "Sunny.",
         "temp_max": 30,
+        "temp_min": 17
+      }
+    },
+    "2027-01-08": {
+      "7": {
+        "forecast": "Sunny. Winds southerly 25 to 35 km/h.",
+        "icon_code": 1,
+        "precipitation_prob": "0%",
+        "precis": "Sunny.",
+        "temp_max": 32,
         "temp_min": 17
       }
     }
